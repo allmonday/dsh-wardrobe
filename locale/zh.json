@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "衣柜",
+    "description": "家庭衣物管理：微信拍照由模型识图录入，Web 面板照片网格浏览，结合天气生成穿搭推荐。",
+    "detail": "docs/DETAIL.md"
+  }
+}

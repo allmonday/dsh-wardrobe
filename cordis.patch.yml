@@ -1,0 +1,4 @@
+- insert:
+    - id: wardrobe
+      name: '@local/dsh-wardrobe'
+      config: {}

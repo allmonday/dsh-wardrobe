@@ -1,0 +1,17 @@
+# Dependencies (linked installs keep none, but stay safe)
+node_modules/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Logs and temporaries
+*.log
+*.tmp
+*.tmp.*
+tmp/
+
+# Local data that must never leave the machine (the plugin stores its real
+# data under ~/.dsh/wardrobe, outside this repository — this is a safety net)
+wardrobe.json
+photos/
